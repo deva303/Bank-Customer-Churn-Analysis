@@ -483,9 +483,17 @@ SELECT
 FROM churn_modelling
 GROUP BY Geography, balance_group
 ORDER BY Geography, balance_group;
+------------------------------------------
 
+27. Geography ( Data Distribution Analysis. )
 
-
-
-
-
+SELECT
+    Geography,
+    COUNT(*) AS zero_balance_customers,
+    SUM(Exited = 1) AS churned_customers,
+    SUM(Exited = 0) AS retained_customers,
+    ROUND(AVG(Exited) * 100, 2) AS churn_rate
+FROM churn_modelling
+WHERE Balance = 0
+GROUP BY Geography
+ORDER BY Geography;
