@@ -68,3 +68,18 @@ The dataset contains customer information such as:
 8. Insight Generation
 9. Business Recommendations
 10. Final Presentation
+
+## 7. Data Cleaning Desicions
+
+The following activities were performed:
+
+- Created a separate working table for data cleaning.
+- Preserved the original dataset without modifying it.
+- Checked all 14 columns for NULL values.
+- Investigated duplicate CustomerId values.
+- Investigated duplicate RowNumber values.
+- Checked for exact duplicate records.
+- Validated categorical column values.
+- Validated numerical column ranges against original EDA results.
+- Verified CustomerId uniqueness.
+- Compared raw and cleaned table record counts.
