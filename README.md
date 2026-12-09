@@ -1,1 +1,70 @@
-# Bank-Customer-Churn-Analysis
+# Bank Customer Churn Analysis
+
+## 1. Project Overview
+
+This project focuses on analyzing customer churn in the banking industry to identify patterns and factors that influence customers to leave a bank.
+
+The objective is to understand customer behavior, identify high-risk customer segments, and generate actionable business recommendations to improve customer retention.
+
+## 2. Business Problem
+
+Customer churn is a major challenge for banks because losing existing customers can negatively impact revenue, profitability, and long-term business growth.
+
+The bank wants to understand:
+
+- Why are customers leaving the bank?
+- Which customer segments have higher churn rates?
+- Does customer age, geography, or account balance influence churn?
+- What factors are associated with customer churn?
+- How can the bank improve customer retention?
+
+## 3. Project Objectives
+
+- Analyze customer churn patterns and trends.
+- Identify key factors influencing customer churn.
+- Understand customer demographics and banking behavior.
+- Compare churn rates across different customer segments.
+- Generate actionable business insights.
+- Provide recommendations to improve customer retention.
+
+## 4. Dataset Description
+
+- **Dataset Name:** Churn_Modelling.csv
+- **Total Records:** 10,000
+- **Total Columns:** 14
+- **Target Variable:** Exited
+
+The dataset contains customer information such as:
+
+- Customer demographics
+- Credit scores
+- Account balances
+- Banking product usage
+- Customer activity
+- Estimated salaries
+- Customer churn status
+
+**Target Variable:**
+- `0` = Customer stayed with the bank.
+- `1` = Customer left the bank.
+
+## 5. Tools & Technologies
+
+- **SQL (MySQL):** Data exploration, cleaning, and analysis.
+- **Python:** Data analysis and additional processing.
+- **Microsoft Excel:** Data inspection and validation.
+- **Power BI:** Interactive dashboards and visualization.
+- **GitHub:** Project documentation and version control.
+
+## 6. Project Workflow
+
+1. Business Problem Understanding
+2. Data Collection
+3. Data Understanding
+4. Exploratory Data Analysis (EDA)
+5. Data Cleaning and Preparation
+6. Data Analysis
+7. Data Visualization
+8. Insight Generation
+9. Business Recommendations
+10. Final Presentation
