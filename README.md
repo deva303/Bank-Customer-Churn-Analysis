@@ -51,7 +51,6 @@ The dataset contains customer information such as:
 ## 5. Tools & Technologies
 
 - **SQL (MySQL):** Data exploration, cleaning, and analysis.
-- **Python:** Data analysis and additional processing.
 - **Microsoft Excel:** Data inspection and validation.
 - **Power BI:** Interactive dashboards and visualization.
 - **GitHub:** Project documentation and version control.
