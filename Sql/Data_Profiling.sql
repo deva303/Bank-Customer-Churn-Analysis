@@ -444,7 +444,7 @@ GROUP BY Geography, Gender
 ORDER BY Geography, Gender;
 ------------------------------------------
 
-26. Geography & Age ( Data Distribution Analysis. )
+27. Geography & Age ( Data Distribution Analysis. )
 
 SELECT
     Geography,
@@ -465,7 +465,7 @@ GROUP BY Geography, age_group
 ORDER BY Geography, age_group;
 ------------------------------------------
 
-26. Geography & Balance ( Data Distribution Analysis. )
+28. Geography & Balance ( Data Distribution Analysis. )
 
 SELECT
     Geography,
@@ -485,7 +485,7 @@ GROUP BY Geography, balance_group
 ORDER BY Geography, balance_group;
 ------------------------------------------
 
-27. Geography ( Data Distribution Analysis. )
+29. Geography ( Data Distribution Analysis. )
 
 SELECT
     Geography,
