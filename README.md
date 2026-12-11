@@ -84,7 +84,7 @@ The following activities were performed:
 - Compared raw and cleaned table record counts.
 
 ## 8. Dashboard Visuals
-![Database](Reports/DB1.png)
+![Dashboard](Reports/DB1.png)
 
-![Database](Reports/DB2.png)
+![Dashboard](Reports/DB2.png)
 
