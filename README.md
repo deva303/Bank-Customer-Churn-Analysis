@@ -103,3 +103,27 @@ The following findings are particularly important for the bank:
 
 ![Dashboard](Reports/DB2.png)
 
+## 10. Overall Business Recommendations
+
+Based on the observed churn patterns, the following actions may help the bank improve customer retention:
+
+### 1. Improve Customer Engagement
+Identify inactive customers and introduce suitable re-engagement campaigns.
+
+### 2. Focus on High-Churn Geographies
+Investigate customer satisfaction and service experience in Germany.
+
+### 3. Develop Age-Specific Retention Strategies
+Understand the banking needs of customers aged 40–59, particularly those aged 50–59.
+
+### 4. Investigate Product Usage
+Examine why customers with three or four products show unusually high churn rates.
+
+### 5. Improve Customer Feedback Collection
+Collect feedback from existing and churned customers to identify possible reasons for customer exits.
+
+### 6. Use Customer Segmentation
+Combine geography, age, gender, balance, product count, and activity status to identify customer segments requiring further attention.
+
+### 7. Monitor Churn Regularly
+Track churn rate and customer activity over time to evaluate retention initiatives.
