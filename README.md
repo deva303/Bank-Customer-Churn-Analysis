@@ -98,7 +98,7 @@ The following findings are particularly important for the bank:
 9. German customers aged 50–59 have a churn rate of 70.04%.
 10. German high-balance customers have a churn rate of 39.10%.
 
-## 8. Dashboard Visuals
+## 9. Dashboard Visuals
 ![Dashboard](Reports/DB1.png)
 
 ![Dashboard](Reports/DB2.png)
