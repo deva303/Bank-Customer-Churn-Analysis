@@ -1,5 +1,4 @@
 
-
 SELECT
     COUNT(*) AS total_records,
 
