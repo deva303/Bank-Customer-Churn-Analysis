@@ -83,6 +83,21 @@ The following activities were performed:
 - Verified CustomerId uniqueness.
 - Compared raw and cleaned table record counts.
 
+## 8. Key Business Findings – Summary
+
+The following findings are particularly important for the bank:
+
+1. Overall customer churn rate is 20.37%.
+2. Germany has the highest geographical churn rate at 32.44%.
+3. Customers aged 50–59 have the highest age-group churn rate at 56.04%.
+4. Female customers have a higher churn rate than male customers.
+5. Inactive customers have a churn rate of 26.85%, compared with 14.27% for active customers.
+6. Customers with two products have a relatively low churn rate of 7.58%.
+7. Customers with three and four products show very high churn rates, but their sample sizes are small.
+8. German female customers have a churn rate of 37.55%.
+9. German customers aged 50–59 have a churn rate of 70.04%.
+10. German high-balance customers have a churn rate of 39.10%.
+
 ## 8. Dashboard Visuals
 ![Dashboard](Reports/DB1.png)
 
