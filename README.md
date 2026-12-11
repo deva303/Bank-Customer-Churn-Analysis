@@ -82,3 +82,5 @@ The following activities were performed:
 - Validated numerical column ranges against original EDA results.
 - Verified CustomerId uniqueness.
 - Compared raw and cleaned table record counts.
+
+## 8. Dashboard Visuals
